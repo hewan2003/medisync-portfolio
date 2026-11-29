@@ -1,0 +1,13 @@
+.container{
+    background-color: #092D13;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+}
