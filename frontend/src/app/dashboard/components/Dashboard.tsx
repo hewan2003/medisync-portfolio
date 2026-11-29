@@ -10,7 +10,7 @@ export function Dashboard() {
     <div className="space-y-8">
       <div>
         <h1 className="text-3xl font-medium">Good afternoon, John! 👋</h1>
-        <p className="text-muted-foreground mt-1">Here's your health overview for today</p>
+        <p className="text-muted-foreground mt-1">Your health overview for today</p>
       </div>
       
       {/* Top Section - Profile and Blood Pressure */}
